@@ -7,25 +7,12 @@ vulkan-renderer
 .. image:: documentation/source/images/inexor-banner.svg
 
 
-FAQ and documentation
-#####################
+Introduction
+############
 
-Quickstart: `Building Instructions`_ (`Windows`_/`Linux`_) & `Getting started`_
+Read this: `Getting started`_
 
-.. _Building Instructions: https://inexor-vulkan-renderer.readthedocs.io/en/latest/building.html
-.. _Windows: https://inexor-vulkan-renderer.readthedocs.io/en/latest/building.html#building-windows
-.. _Linux: https://inexor-vulkan-renderer.readthedocs.io/en/latest/building.html#building-linux
 .. _Getting started: https://inexor-vulkan-renderer.readthedocs.io/en/latest/getting-started.html
-
-
-Inexor is an open-source project which combines modern C++ with Vulkan API.
-
-Our current main objective is the development of a new 3d octree game engine.
-
-`Click here <https://inexor-vulkan-renderer.readthedocs.io/en/latest/>`__ to read our faq and documentation.
-
-Inexor is licensed under the `MIT license <https://github.com/inexorgame/vulkan-renderer/blob/main/LICENSE>`__.
-
 
 .. Badges.
 
