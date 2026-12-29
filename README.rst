@@ -4,15 +4,12 @@ vulkan-renderer
 
 |language| |platforms| |github actions| |readthedocs| |discord| |license|
 
+**New here?**: `Read the documentation`_
+
+.. _Read the documentation: https://inexor-vulkan-renderer.readthedocs.io/en/latest/getting-started.html
+
 .. image:: documentation/source/images/inexor-banner.svg
-
-
-Introduction
-############
-
-Read this: `Getting started`_
-
-.. _Getting started: https://inexor-vulkan-renderer.readthedocs.io/en/latest/getting-started.html
+   :width: 50%
 
 .. Badges.
 
