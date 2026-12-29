@@ -12,10 +12,10 @@ FAQ and documentation
 
 Quickstart: `Building Instructions`_ (`Windows`_/`Linux`_) & `Getting started`_
 
-.. _Building Instructions: https://inexor-vulkan-renderer.readthedocs.io/en/latest/development/building.html
-.. _Windows: https://inexor-vulkan-renderer.readthedocs.io/en/latest/development/building.html#building-windows
-.. _Linux: https://inexor-vulkan-renderer.readthedocs.io/en/latest/development/building.html#building-linux
-.. _Getting started: https://inexor-vulkan-renderer.readthedocs.io/en/latest/development/getting-started.html
+.. _Building Instructions: https://inexor-vulkan-renderer.readthedocs.io/en/latest/building.html
+.. _Windows: https://inexor-vulkan-renderer.readthedocs.io/en/latest/building.html#building-windows
+.. _Linux: https://inexor-vulkan-renderer.readthedocs.io/en/latest/building.html#building-linux
+.. _Getting started: https://inexor-vulkan-renderer.readthedocs.io/en/latest/getting-started.html
 
 
 Inexor is an open-source project which combines modern C++ with Vulkan API.
@@ -25,16 +25,6 @@ Our current main objective is the development of a new 3d octree game engine.
 `Click here <https://inexor-vulkan-renderer.readthedocs.io/en/latest/>`__ to read our faq and documentation.
 
 Inexor is licensed under the `MIT license <https://github.com/inexorgame/vulkan-renderer/blob/main/LICENSE>`__.
-
-
-Sponsors
-########
-
-Special thanks to `JetBrains <https://www.jetbrains.com/?from=github.com/inexorgame>`__ for providing us with CLion licenses!
-
-
-.. image:: documentation/source/images/icon_CLion.svg
-   :width: 150px
 
 
 .. Badges.
