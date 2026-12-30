@@ -49,7 +49,7 @@ include(cmake/dependencies.cmake)
 
 set(CMAKE_COLOR_DIAGNOSTICS ON CACHE BOOL "Enable colored compiler diagnostics" FORCE)
 
-add_subdirectory(shaders)
+add_subdirectory(assets/shaders)
 
 add_subdirectory(src)
 

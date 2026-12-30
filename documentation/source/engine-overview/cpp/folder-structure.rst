@@ -20,6 +20,7 @@ Folder Structure
     ├── assets/
     │   ├── fonts/              «ImGui font files»             
     │   ├── models/             «glTF2 models»
+    │   ├── shaders/            «GLSL shaders and SPIR-V binaries»
     │   └── textures/           «textures»
     ├── benchmarks/             «benchmarks»
     ├── configuration/          «TOML configuration files»
@@ -29,6 +30,5 @@ Folder Structure
     │   └── source/             «documentation source code»
     ├── example/                «example application»
     ├── include/                «header files»
-    ├── shaders/                «GLSL shaders»
     ├── src/                    «source code»
     └── tests/                  «unit tests»
