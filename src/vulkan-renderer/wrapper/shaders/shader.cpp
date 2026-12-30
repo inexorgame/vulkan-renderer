@@ -1,11 +1,11 @@
-#include "inexor/vulkan-renderer/wrapper/shaders/shader.hpp"
+#include "vulkan-renderer/wrapper/shaders/shader.hpp"
 
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/tools/file.hpp"
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
-#include "inexor/vulkan-renderer/tools/representation.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/device.hpp"
-#include "inexor/vulkan-renderer/wrapper/shaders/spirv-reflect.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/file.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/tools/representation.hpp"
+#include "vulkan-renderer/wrapper/core/device.hpp"
+#include "vulkan-renderer/wrapper/shaders/spirv-reflect.hpp"
 
 #include <cassert>
 #include <span>

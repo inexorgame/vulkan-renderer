@@ -1,4 +1,4 @@
-#include "inexor/vulkan-renderer/tools/application_performance_measurements.hpp"
+#include "vulkan-renderer/tools/application_performance_measurements.hpp"
 #include <algorithm>
 
 namespace inexor::vulkan_renderer::tools {

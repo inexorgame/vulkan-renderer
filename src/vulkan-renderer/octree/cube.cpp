@@ -1,7 +1,7 @@
-#include "inexor/vulkan-renderer/octree/cube.hpp"
+#include "vulkan-renderer/octree/cube.hpp"
 
-#include "inexor/vulkan-renderer/octree/indentation.hpp"
-#include "inexor/vulkan-renderer/tools/random.hpp"
+#include "vulkan-renderer/octree/indentation.hpp"
+#include "vulkan-renderer/tools/random.hpp"
 
 #include <functional>
 #include <stdexcept>

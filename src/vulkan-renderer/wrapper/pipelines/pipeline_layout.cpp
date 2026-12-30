@@ -1,8 +1,8 @@
-#include "inexor/vulkan-renderer/wrapper/pipelines/pipeline_layout.hpp"
+#include "vulkan-renderer/wrapper/pipelines/pipeline_layout.hpp"
 
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/device.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/wrapper/core/device.hpp"
 
 #include <utility>
 

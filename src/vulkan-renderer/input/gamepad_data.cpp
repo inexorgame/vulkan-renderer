@@ -1,4 +1,4 @@
-#include "inexor/vulkan-renderer/input/gamepad_data.hpp"
+#include "vulkan-renderer/input/gamepad_data.hpp"
 
 #include <mutex>
 

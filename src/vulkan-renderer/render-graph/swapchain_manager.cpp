@@ -1,8 +1,8 @@
-#include "inexor/vulkan-renderer/render-graph/swapchain_manager.hpp"
+#include "vulkan-renderer/render-graph/swapchain_manager.hpp"
 
-#include "inexor/vulkan-renderer/render-graph/graphics_pass.hpp"
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/wrapper/commands/command_buffer_builder.hpp"
+#include "vulkan-renderer/render-graph/graphics_pass.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/wrapper/commands/command_buffer_builder.hpp"
 
 #include <algorithm>
 #include <stdexcept>

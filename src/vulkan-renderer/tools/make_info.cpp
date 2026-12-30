@@ -1,4 +1,4 @@
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
 
 #include <volk.h>
 

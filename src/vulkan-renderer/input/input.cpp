@@ -1,7 +1,7 @@
-#include "inexor/vulkan-renderer/input/input.hpp"
+#include "vulkan-renderer/input/input.hpp"
 
-#include "inexor/vulkan-renderer/input/gamepad_data.hpp"
-#include "inexor/vulkan-renderer/input/keyboard_mouse_data.hpp"
+#include "vulkan-renderer/input/gamepad_data.hpp"
+#include "vulkan-renderer/input/keyboard_mouse_data.hpp"
 
 #include <GLFW/glfw3.h>
 

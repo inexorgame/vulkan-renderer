@@ -1,6 +1,6 @@
-#include "inexor/vulkan-renderer/octree/collision_query.hpp"
+#include "vulkan-renderer/octree/collision_query.hpp"
 
-#include "inexor/vulkan-renderer/octree/cube.hpp"
+#include "vulkan-renderer/octree/cube.hpp"
 
 #include <glm/gtx/intersect.hpp>
 #include <glm/gtx/norm.hpp>

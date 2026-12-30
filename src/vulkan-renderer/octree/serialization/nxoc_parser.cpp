@@ -1,7 +1,7 @@
-#include "inexor/vulkan-renderer/octree/serialization/nxoc_parser.hpp"
+#include "vulkan-renderer/octree/serialization/nxoc_parser.hpp"
 
-#include "inexor/vulkan-renderer/octree/cube.hpp"
-#include "inexor/vulkan-renderer/octree/serialization/byte_stream.hpp"
+#include "vulkan-renderer/octree/cube.hpp"
+#include "vulkan-renderer/octree/serialization/byte_stream.hpp"
 
 #include <functional>
 

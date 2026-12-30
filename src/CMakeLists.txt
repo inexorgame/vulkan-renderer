@@ -138,8 +138,8 @@ endif()
 
 # replace variables in header file with CMake values
 configure_file(
-    ${PROJECT_SOURCE_DIR}/include/inexor/vulkan-renderer/meta/meta.hpp.in
-    ${CMAKE_CURRENT_BINARY_DIR}/include/inexor/vulkan-renderer/meta/meta.hpp
+    ${PROJECT_SOURCE_DIR}/include/vulkan-renderer/meta/meta.hpp.in
+    ${CMAKE_CURRENT_BINARY_DIR}/include/vulkan-renderer/meta/meta.hpp
 )
 
 target_include_directories(inexor-vulkan-renderer-core-lib PUBLIC

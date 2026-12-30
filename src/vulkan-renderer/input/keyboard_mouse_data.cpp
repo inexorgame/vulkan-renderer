@@ -1,4 +1,4 @@
-#include "inexor/vulkan-renderer/input/keyboard_mouse_data.hpp"
+#include "vulkan-renderer/input/keyboard_mouse_data.hpp"
 
 #include <cassert>
 #include <mutex>

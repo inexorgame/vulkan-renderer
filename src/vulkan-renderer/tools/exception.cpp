@@ -1,6 +1,6 @@
-#include "inexor/vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
 
-#include "inexor/vulkan-renderer/tools/representation.hpp"
+#include "vulkan-renderer/tools/representation.hpp"
 
 namespace inexor::vulkan_renderer::tools {
 

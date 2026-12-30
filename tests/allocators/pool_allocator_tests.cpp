@@ -1,7 +1,7 @@
 #include <gtest/gtest.h>
 
-#include "inexor/vulkan-renderer/tools/allocators/pool_allocator.hpp"
-#include "inexor/vulkan-renderer/tools/random.hpp"
+#include "vulkan-renderer/tools/allocators/pool_allocator.hpp"
+#include "vulkan-renderer/tools/random.hpp"
 
 #include <spdlog/spdlog.h>
 

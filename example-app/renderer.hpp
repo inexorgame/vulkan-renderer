@@ -1,17 +1,17 @@
 ﻿#pragma once
 
-#include "inexor/vulkan-renderer/render-graph/render_graph.hpp"
-#include "inexor/vulkan-renderer/render-modules/imgui/imgui_renderer.hpp"
-#include "inexor/vulkan-renderer/render-modules/octree/octree_renderer.hpp"
-#include "inexor/vulkan-renderer/tools/camera.hpp"
-#include "inexor/vulkan-renderer/tools/fps_limiter.hpp"
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
-#include "inexor/vulkan-renderer/tools/time_step.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/debug_callback.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/instance.hpp"
-#include "inexor/vulkan-renderer/wrapper/pipelines/graphics_pipeline.hpp"
-#include "inexor/vulkan-renderer/wrapper/pipelines/pipeline_cache.hpp"
-#include "inexor/vulkan-renderer/wrapper/shaders/shader.hpp"
+#include "vulkan-renderer/render-graph/render_graph.hpp"
+#include "vulkan-renderer/render-modules/imgui/imgui_renderer.hpp"
+#include "vulkan-renderer/render-modules/octree/octree_renderer.hpp"
+#include "vulkan-renderer/tools/camera.hpp"
+#include "vulkan-renderer/tools/fps_limiter.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/tools/time_step.hpp"
+#include "vulkan-renderer/wrapper/core/debug_callback.hpp"
+#include "vulkan-renderer/wrapper/core/instance.hpp"
+#include "vulkan-renderer/wrapper/pipelines/graphics_pipeline.hpp"
+#include "vulkan-renderer/wrapper/pipelines/pipeline_cache.hpp"
+#include "vulkan-renderer/wrapper/shaders/shader.hpp"
 
 #include <memory>
 #include <string_view>

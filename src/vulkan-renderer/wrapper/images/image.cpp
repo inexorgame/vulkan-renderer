@@ -1,7 +1,7 @@
-#include "inexor/vulkan-renderer/wrapper/images/image.hpp"
+#include "vulkan-renderer/wrapper/images/image.hpp"
 
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/device.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/wrapper/core/device.hpp"
 
 #include <utility>
 

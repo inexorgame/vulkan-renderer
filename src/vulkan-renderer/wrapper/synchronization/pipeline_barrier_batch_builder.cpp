@@ -1,6 +1,6 @@
-#include "inexor/vulkan-renderer/wrapper/synchronization/pipeline_barrier_batch_builder.hpp"
+#include "vulkan-renderer/wrapper/synchronization/pipeline_barrier_batch_builder.hpp"
 
-#include "inexor/vulkan-renderer/wrapper/commands/command_buffer_builder.hpp"
+#include "vulkan-renderer/wrapper/commands/command_buffer_builder.hpp"
 
 #include <spdlog/spdlog.h>
 

@@ -1,4 +1,4 @@
-#include "inexor/vulkan-renderer/wrapper/shaders/spirv-reflect.hpp"
+#include "vulkan-renderer/wrapper/shaders/spirv-reflect.hpp"
 
 #include <spirv_reflect.h>
 

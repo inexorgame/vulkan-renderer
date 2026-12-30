@@ -1,7 +1,7 @@
-#include "inexor/vulkan-renderer/wrapper/descriptors/descriptor_set_layout.hpp"
+#include "vulkan-renderer/wrapper/descriptors/descriptor_set_layout.hpp"
 
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/device.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/wrapper/core/device.hpp"
 
 #include <utility>
 

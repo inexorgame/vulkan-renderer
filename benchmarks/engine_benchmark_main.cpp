@@ -1,6 +1,6 @@
 #include <benchmark/benchmark.h>
 
-#include "inexor/vulkan-renderer/meta/meta.hpp"
+#include "vulkan-renderer/meta/meta.hpp"
 
 #include <iostream>
 

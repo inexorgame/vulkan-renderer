@@ -1,7 +1,7 @@
-#include "inexor/vulkan-renderer/tools/enumerate.hpp"
+#include "vulkan-renderer/tools/enumerate.hpp"
 
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
 
 #include <cstdint>
 
