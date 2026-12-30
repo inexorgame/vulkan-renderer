@@ -50,8 +50,8 @@ OctreeRenderer::OctreeRenderer(std::shared_ptr<RenderGraph> render_graph, std::w
     }
 
     // Load vertex and fragment shader for octree rendering
-    m_vertex_shader = std::make_shared<Shader>(render_graph->device(), "shaders/main.vert.spv");
-    m_fragment_shader = std::make_shared<Shader>(render_graph->device(), "shaders/main.frag.spv");
+    m_vertex_shader = std::make_shared<Shader>(render_graph->device(), "assets/shaders/main.vert.spv");
+    m_fragment_shader = std::make_shared<Shader>(render_graph->device(), "assets/shaders/main.frag.spv");
 
     m_mvp_matrix = render_graph->add_buffer(
         "model/view/proj", BufferType::UNIFORM_BUFFER,

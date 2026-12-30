@@ -53,8 +53,8 @@ ImGuiRenderer::ImGuiRenderer(std::shared_ptr<RenderGraph> render_graph, std::wea
     io.FontGlobalScale = 1.0f;
 
     spdlog::trace("Loading ImGUI shaders");
-    m_vertex_shader = std::make_shared<Shader>(render_graph->device(), "shaders/ui.vert.spv");
-    m_fragment_shader = std::make_shared<Shader>(render_graph->device(), "shaders/ui.frag.spv");
+    m_vertex_shader = std::make_shared<Shader>(render_graph->device(), "assets/shaders/ui.vert.spv");
+    m_fragment_shader = std::make_shared<Shader>(render_graph->device(), "assets/shaders/ui.frag.spv");
 
     constexpr const char *FONT_FILE_PATH = "assets/fonts/NotoSans-Bold.ttf";
     constexpr float FONT_SIZE = 18.0f;

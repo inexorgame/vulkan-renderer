@@ -20,12 +20,12 @@ name = "Inexor vulkan-renderer"
 [shaders]
 [shaders.vertex]
 files = [
-	"shaders/main.vert.spv",
+	"assets/shaders/main.vert.spv",
 ]
 
 [shaders.fragment]
 files = [
-	"shaders/main.frag.spv",
+	"assets/shaders/main.frag.spv",
 ]
 
 # TODO: Use key/value pairs and give textures user friendly names.
