@@ -8,3 +8,4 @@ Contact
 
 .. |discord| image:: https://img.shields.io/discord/698219248954376256?logo=discord
    :target: https://discord.com/invite/acUW8k7
+   :alt: Join the Inexor Discord community.

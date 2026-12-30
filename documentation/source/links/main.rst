@@ -4,6 +4,7 @@ Helpful Links
 =============
 
 .. image:: /images/vulkan.png
+   :alt: Vulkan graphics API logo.
 
 - `Vulkan API website <https://www.khronos.org/vulkan/>`__
 - `Awesome Vulkan List <https://github.com/vinjn/awesome-vulkan>`__

@@ -6,6 +6,7 @@ How to Contribute
     :maxdepth: 2
 
     contribute-code
+    contribute-documentation
     contribute-art
     contributors
     code-of-conduct

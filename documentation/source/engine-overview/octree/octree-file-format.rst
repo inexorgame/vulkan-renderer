@@ -1,6 +1,8 @@
 Octree File Format
 ==================
 
+.. highlight:: text
+
 The Inexor octree format describes the structure of the maps (and even models) created in Inexor.
 
 Terminology
@@ -106,7 +108,7 @@ The following corner indices are associated to the faces:
 Every cube can be indented at each corner to all axis by 8 steps. In total there are 9 position/level on each axis.
 The following diagram shows the indentation levels of Corner 1 on the x-axis.
 
-.. image:: ../../octree-file-format/octree_indentation.svg
+.. image:: ../../images/octree-file-format/octree_indentation.svg
     :width: 500
     :alt: Octree indentation
 
@@ -145,7 +147,7 @@ The following diagram shows the indentation levels of Corner 1 on the x-axis.
 Format Specification
 --------------------
 
-Using this :doc:`binary format syntax </development/reference/binary-format-specification>`.
+Using this :doc:`binary format syntax <octree-binary-format-specification>`.
 
 **Cube Types**
 

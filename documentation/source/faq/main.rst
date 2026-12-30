@@ -23,6 +23,7 @@ What is Inexor?
 ---------------
 
 .. image:: ../images/inexor-banner.svg
+   :alt: Inexor vulkan-renderer banner.
    :width: 700px
 
 Inexor is a MIT-licensed open-source project which develops a new 3D octree game engine by combining `modern C++ <https://awesomecpp.com/>`__ with Vulkan `Vulkan API 1.3 <https://www.khronos.org/vulkan/>`__.
@@ -93,6 +94,7 @@ What is Vulkan API?
 -------------------
 
 .. image:: /images/vulkan.png
+   :alt: Vulkan graphics API logo.
 
 Inexor uses `Vulkan API <https://www.khronos.org/vulkan/>`__ as rendering backend. Vulkan is a new, multi platform low level API (`application programming interface <https://en.wikipedia.org/wiki/Application_programming_interface>`__) for high-performance graphics programming and computing. It is the successor to `OpenGL <https://en.wikipedia.org/wiki/OpenGL>`__, and it is important to state that is is very different from it. Vulkan is not just a new version of OpenGL or an extension of it. Instead, Vulkan is a very low level API which allows for much deeper control over the graphics card and the driver, like `DirectX 12 <https://en.wikipedia.org/wiki/DirectX>`__ or Apple's `Metal <https://en.wikipedia.org/wiki/Metal_(API)>`__. Unlike OpenGL, Vulkan API is build in a way it fits the architecture of modern graphics cards. This offers `better performance <https://stackoverflow.com/questions/56766983/what-can-vulkan-do-specifically-that-opengl-4-6-cannot>`__ due to reduction of overhead and driver guesswork during runtime. This results in higher frame rate, more predictable CPU workload and a lower memory usage. The most important benefit of Vulkan is the fact that it allows for `multithreaded rendering <https://stackoverflow.com/questions/11097170/multithreaded-rendering-on-opengl>`__, which is not possible in OpenGL at all. In general, Vulkan does a lot of work during the initialization of the application but therefore reduces work during rendering. Since Vulkan is much more explicit in terms of code, it foces you to think about the structure and architecture of your code. Both Vulkan and OpenGL are being developed by the `Khronos Group <https://www.khronos.org/>`__. Vulkan is being developed through an `unprecedented collaboration <https://www.khronos.org/members/list>`__ of major industry-leading companies (Google, Intel, AMD, NVIDIA, Sony, Samsung, Huawei, Qualcomm, Valve Software and many more). Vulkan is the only multi platform low level graphics API.
 
@@ -152,7 +154,7 @@ Can you explain Vulkan API in simple terms?
 - Vulkan allows programmers to make more effective use of multiple CPU cores.
 
 Why are CPU and GPU multithreading important?
---------------------------------------------
+---------------------------------------------
 
 Modern engines need to keep both the CPU and the GPU busy.
 

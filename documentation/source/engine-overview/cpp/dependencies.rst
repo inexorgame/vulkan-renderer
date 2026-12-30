@@ -2,9 +2,9 @@ Dependencies
 ============
 
 * The C++ dependencies are directly downloaded by `CMake <https://cmake.org/>`__ with `FetchContent_Declare <https://cmake.org/cmake/help/latest/module/FetchContent.html#command:fetchcontent_declare>`__ and `FetchContent_MakeAvailable <https://cmake.org/cmake/help/latest/module/FetchContent.html#command:fetchcontent_makeavailable>`__
-* All required C++ dependencies are listed in ``dependencies.cmake`` in the root of the `GitHub repository <https://github.com/inexorgame/vulkan-renderer.git>`__, which contains the following:
+* C++ dependencies are declared in ``cmake/dependencies.cmake``. A declaration does not mean a dependency is used at runtime; each target requests the libraries it needs.
 
-.. literalinclude:: ../../../../dependencies.cmake
+.. literalinclude:: ../../../../cmake/dependencies.cmake
    :language: cmake
    :linenos:
 

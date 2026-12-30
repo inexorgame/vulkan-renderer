@@ -1,8 +1,11 @@
 Error Handling with Exceptions
 ==============================
 
-.. note::
-    This page will be updated when rendergraph2 will be merged. Read `pull request 533 <https://github.com/inexorgame/vulkan-renderer/pull/533>`__.
+The wrappers use :cpp:class:`inexor::vulkan_renderer::tools::InexorException`
+for engine errors and :cpp:class:`inexor::vulkan_renderer::tools::VulkanException`
+for Vulkan failures. Both capture source-location information.
+Handle expected statuses, such as swapchain recreation, at the call site;
+do not turn every nonzero ``VkResult`` into an unrecoverable error.
 
 We use `exceptions <https://www.cplusplus.com/reference/exception/exception/>`__ as for error handling, as it is proposed by the `C++ core guidelines <https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-errors>`__. It should only be used for error handling and mainly in code areas which are not performance critical. It also should only be used for *exceptional errors*, which can't be ignored easily. Exceptions are not without criticism, but all alternatives (like return codes for examples) are not free either. In some areas, as in constructors for example, no return codes can be used at all. A detailed discussion why to use exceptions can be found `here <https://isocpp.org/wiki/faq/exceptions>`__.
 

@@ -1,7 +1,7 @@
 .. _AUTOMATIC_GPU_SELECTION:
 
 Automatic GPU Selection 
-=======================
+========================
 
 - In Vulkan API, the word physical device is a more general word for all types of graphics cards, integrated gpus and more.
 - If multiple physical devices are available on the system, Inexor engine is able to pick the most suitable one automatically.

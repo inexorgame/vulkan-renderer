@@ -12,7 +12,7 @@ Options that take a value accept either ``--option=value`` or
 
     Specifies which GPU to use by array index, **starting from 0**.
 
-.. note:: The engine checks if this index is valid and if the selected GPU is suitable for the requested device level. If the GPU is not suitable, automatic GPU selection rules apply (see :ref:`_AUTOMATIC_GPU_SELECTION`).
+.. note:: The engine checks if this index is valid and if the selected GPU is suitable for the requested device level. If the GPU is not suitable, automatic GPU selection rules apply (see :ref:`AUTOMATIC_GPU_SELECTION`).
 
 .. option:: --vsync
 

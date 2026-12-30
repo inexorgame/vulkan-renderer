@@ -74,6 +74,7 @@ exhale_args = {
     EXTRACT_PRIVATE = YES
     EXTRACT_ALL = YES""",
     "verboseBuild": True,
+    "alwaysColorize": False,
 }
 
 # Tell sphinx what the primary language being documented is.

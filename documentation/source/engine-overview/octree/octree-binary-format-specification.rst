@@ -1,6 +1,11 @@
 Octree Binary Format Specification
 ==================================
 
+.. highlight:: text
+
+This page defines the notation used in :doc:`octree-file-format`; the examples
+are a descriptive format language, not C++ source code.
+
 Comments start with ``//``, everything after for the rest of the line is ignored.
 
 Spaces can be used to improve the readability, but are not required. Spaces are preferred over tabs.

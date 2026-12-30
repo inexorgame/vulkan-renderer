@@ -17,12 +17,10 @@ Signing Commits
 Commit Naming Convention
 ------------------------
 
-The commit naming convention will be checked by our continuous integration. In order to be valid, the following rules must all be fulfilled:
-
-- The commit message itself must consist of the following characters: letters ``a-z``, numbers ``0-9``
-- The commit message must begin with a capital letter
-- The commit message must exist and it must not be empty
-- The commit message must not end with ``.``, ``!`` or ``?``
+Use a short, descriptive subject beginning with a capital letter and without
+trailing sentence punctuation. Spaces and ordinary punctuation within the
+subject are allowed, as shown below. The current CI workflow does not contain
+a commit-subject validation job.
 
 **Examples**
 
@@ -32,6 +30,5 @@ The commit naming convention will be checked by our continuous integration. In o
 - ``Add commit naming check``
 - ``Move GPU info to vk tools``
 
-**Additional Information**
-
-The Regex pattern for the message is ``^[A-Z0-9]\S*(?:\s\S*)+[^.!?,\s]$``
+Before opening a pull request, run the relevant tests and formatting checks.
+For documentation changes, follow :doc:`contribute-documentation`.

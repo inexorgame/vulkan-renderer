@@ -91,8 +91,9 @@ Octree
     octree/octree-intro
     octree/octree-collision
     octree/octree-file-format
-    octree/octree-material-system.rst
-    octree/octree-templates.rst
+    octree/octree-binary-format-specification
+    octree/octree-material-system
+    octree/octree-templates
 
 glTF2 Models
 ------------

@@ -116,49 +116,96 @@ Some labels are mutual to each other like ``org:in progress`` and ``org:on hold`
 +---------------------+----------+---------------+------------------------------------------------------------------------------------+---------+
 
 .. |cat:benchmark| image:: https://img.shields.io/badge/-cat:benchmark-C0E169
+   :alt: cat:benchmark label.
 .. |cat:bug| image:: https://img.shields.io/badge/-cat:bug-FF0000
+   :alt: cat:bug label.
 .. |cat:crash| image:: https://img.shields.io/badge/-cat:crash-FF0000
+   :alt: cat:crash label.
 .. |cat:dependency| image:: https://img.shields.io/badge/-cat:dependency-BFD4F2
+   :alt: cat:dependency label.
 .. |cat:dev tools| image:: https://img.shields.io/badge/-cat:dev_tools-78A600
+   :alt: cat:dev tools label.
 .. |cat:documentation| image:: https://img.shields.io/badge/-cat:documentation-D1D100
+   :alt: cat:documentation label.
 .. |cat:enhancement| image:: https://img.shields.io/badge/-cat:enhancement-0025FF
+   :alt: cat:enhancement label.
 .. |cat:performance| image:: https://img.shields.io/badge/-cat:performance-FF6868
+   :alt: cat:performance label.
 .. |cat:refactor| image:: https://img.shields.io/badge/-cat:refactor-FF8C00
+   :alt: cat:refactor label.
 .. |cat:review| image:: https://img.shields.io/badge/-cat:review-69D100
+   :alt: cat:review label.
 .. |cat:security| image:: https://img.shields.io/badge/-cat:security-B60205
+   :alt: cat:security label.
 .. |cat:testing| image:: https://img.shields.io/badge/-cat:testing-C0E169
+   :alt: cat:testing label.
 .. |diff:advanced| image:: https://img.shields.io/badge/-diff:advanced-FEF2C0
+   :alt: diff:advanced label.
 .. |diff:beginner| image:: https://img.shields.io/badge/-diff:beginner-FEF2C0
+   :alt: diff:beginner label.
 .. |diff:expert| image:: https://img.shields.io/badge/-diff:expert-FEF2C0
+   :alt: diff:expert label.
 .. |diff:first issue| image:: https://img.shields.io/badge/-diff:first_issue-FEF2C0
+   :alt: diff:first issue label.
 .. |diff:intermediate| image:: https://img.shields.io/badge/-diff:intermediate-FEF2C0
+   :alt: diff:intermediate label.
 .. |org:discussion| image:: https://img.shields.io/badge/-org:discussion-DDDDDD
+   :alt: org:discussion label.
 .. |org:duplicate| image:: https://img.shields.io/badge/-org:duplicate-DDDDDD
+   :alt: org:duplicate label.
 .. |org:future| image:: https://img.shields.io/badge/-org:future-DDDDDD
+   :alt: org:future label.
 .. |org:help wanted| image:: https://img.shields.io/badge/-org:help_wanted-DDDDDD
+   :alt: org:help wanted label.
 .. |org:idea| image:: https://img.shields.io/badge/-org:idea-DDDDDD
+   :alt: org:idea label.
 .. |org:in progress| image:: https://img.shields.io/badge/-org:in_progress-DDDDDD
+   :alt: org:in progress label.
 .. |org:invalid| image:: https://img.shields.io/badge/-org:invalid-DDDDDD
+   :alt: org:invalid label.
 .. |org:on hold| image:: https://img.shields.io/badge/-org:on_hold-DDDDDD
+   :alt: org:on hold label.
 .. |org:planned| image:: https://img.shields.io/badge/-org:planned-DDDDDD
+   :alt: org:planned label.
 .. |org:third party| image:: https://img.shields.io/badge/-org:third_party-DDDDDD
+   :alt: org:third party label.
 .. |org:triage| image:: https://img.shields.io/badge/-org:triage-D9534F
+   :alt: org:triage label.
 .. |org:wontfix| image:: https://img.shields.io/badge/-org:wontfix-DDDDDD
+   :alt: org:wontfix label.
 .. |feat:ci| image:: https://img.shields.io/badge/-feat:ci-D4C5F9
+   :alt: feat:ci label.
 .. |feat:concurrency| image:: https://img.shields.io/badge/-feat:concurrency-D4C5F9
+   :alt: feat:concurrency label.
 .. |feat:render graph| image:: https://img.shields.io/badge/-feat:render_graph-D4C5F9
+   :alt: feat:render graph label.
 .. |feat:gui| image:: https://img.shields.io/badge/-feat:gui-D4C5F9
+   :alt: feat:gui label.
 .. |feat:input| image:: https://img.shields.io/badge/-feat:input-D4C5F9
+   :alt: feat:input label.
 .. |feat:lightning| image:: https://img.shields.io/badge/-feat:lightning-D4C5F9
+   :alt: feat:lightning label.
 .. |feat:logging| image:: https://img.shields.io/badge/-feat:logging-D4C5F9
+   :alt: feat:logging label.
 .. |feat:octree| image:: https://img.shields.io/badge/-feat:octree-D4C5F9
+   :alt: feat:octree label.
 .. |feat:rendering| image:: https://img.shields.io/badge/-feat:rendering-D4C5F9
+   :alt: feat:rendering label.
 .. |feat:settings| image:: https://img.shields.io/badge/-feat:settings-D4C5F9
+   :alt: feat:settings label.
 .. |feat:shader| image:: https://img.shields.io/badge/-feat:shader-D4C5F9
+   :alt: feat:shader label.
 .. |feat:texture| image:: https://img.shields.io/badge/-feat:texture-D4C5F9
+   :alt: feat:texture label.
 .. |plat:linux| image:: https://img.shields.io/badge/-plat:linux-FFC683
+   :alt: plat:linux label.
 .. |plat:macos| image:: https://img.shields.io/badge/-plat:macos-FFC683
+   :alt: plat:macos label.
 .. |plat:windows| image:: https://img.shields.io/badge/-plat:windows-FFC683
+   :alt: plat:windows label.
 .. |prio:blocker| image:: https://img.shields.io/badge/-prio:blocker-B60205
+   :alt: prio:blocker label.
 .. |prio:high| image:: https://img.shields.io/badge/-prio:high-FF0000
+   :alt: prio:high label.
 .. |prio:low| image:: https://img.shields.io/badge/-prio:low-AD8D43
+   :alt: prio:low label.
