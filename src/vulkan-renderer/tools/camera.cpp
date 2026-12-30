@@ -1,4 +1,4 @@
-#include "inexor/vulkan-renderer/tools/camera.hpp"
+#include "vulkan-renderer/tools/camera.hpp"
 
 #include <algorithm>
 #include <glm/common.hpp>

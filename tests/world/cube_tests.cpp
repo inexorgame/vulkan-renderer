@@ -1,4 +1,4 @@
-#include <inexor/vulkan-renderer/octree/cube.hpp>
+#include <vulkan-renderer/octree/cube.hpp>
 
 #include <gtest/gtest.h>
 

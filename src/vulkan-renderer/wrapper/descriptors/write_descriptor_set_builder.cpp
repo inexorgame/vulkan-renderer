@@ -1,6 +1,6 @@
-#include "inexor/vulkan-renderer/wrapper/descriptors/write_descriptor_set_builder.hpp"
+#include "vulkan-renderer/wrapper/descriptors/write_descriptor_set_builder.hpp"
 
-#include "inexor/vulkan-renderer/wrapper/core/device.hpp"
+#include "vulkan-renderer/wrapper/core/device.hpp"
 
 #include <stdexcept>
 

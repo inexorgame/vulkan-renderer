@@ -1,4 +1,4 @@
-#include "inexor/vulkan-renderer/render-graph/resource_descriptor_manager.hpp"
+#include "vulkan-renderer/render-graph/resource_descriptor_manager.hpp"
 
 #include <spdlog/spdlog.h>
 

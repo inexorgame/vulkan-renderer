@@ -1,7 +1,7 @@
-#include "inexor/vulkan-renderer/wrapper/swapchains/swapchain_utils.hpp"
+#include "vulkan-renderer/wrapper/swapchains/swapchain_utils.hpp"
 
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/tools/representation.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/representation.hpp"
 
 #include <spdlog/spdlog.h>
 

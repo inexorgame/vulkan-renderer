@@ -1,8 +1,8 @@
-#include "inexor/vulkan-renderer/wrapper/core/debug_callback.hpp"
+#include "vulkan-renderer/wrapper/core/debug_callback.hpp"
 
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/instance.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/wrapper/core/instance.hpp"
 
 #include <spdlog/spdlog.h>
 

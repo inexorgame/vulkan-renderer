@@ -1,1 +1,1 @@
-#include "inexor/vulkan-renderer/render-modules/octree/octree_vertex.hpp"
+#include "vulkan-renderer/render-modules/octree/octree_vertex.hpp"

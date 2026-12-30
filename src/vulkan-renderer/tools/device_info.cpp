@@ -1,10 +1,10 @@
-#include "inexor/vulkan-renderer/tools/device_info.hpp"
+#include "vulkan-renderer/tools/device_info.hpp"
 
-#include "inexor/vulkan-renderer/tools/enumerate.hpp"
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
-#include "inexor/vulkan-renderer/tools/representation.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/instance.hpp"
+#include "vulkan-renderer/tools/enumerate.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/tools/representation.hpp"
+#include "vulkan-renderer/wrapper/core/instance.hpp"
 
 #include <spdlog/spdlog.h>
 

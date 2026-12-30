@@ -1,6 +1,6 @@
 #include <gtest/gtest.h>
 
-#include "inexor/vulkan-renderer/tools/device_info.hpp"
+#include "vulkan-renderer/tools/device_info.hpp"
 
 #include <spdlog/spdlog.h>
 

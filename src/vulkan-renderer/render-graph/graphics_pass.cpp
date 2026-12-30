@@ -1,10 +1,10 @@
-#include "inexor/vulkan-renderer/render-graph/graphics_pass.hpp"
+#include "vulkan-renderer/render-graph/graphics_pass.hpp"
 
-#include "inexor/vulkan-renderer/render-graph/buffer.hpp"
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
-#include "inexor/vulkan-renderer/wrapper/descriptors/descriptor_set_layout.hpp"
-#include "inexor/vulkan-renderer/wrapper/swapchains/swapchain.hpp"
+#include "vulkan-renderer/render-graph/buffer.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/wrapper/descriptors/descriptor_set_layout.hpp"
+#include "vulkan-renderer/wrapper/swapchains/swapchain.hpp"
 
 #include <utility>
 

@@ -1,8 +1,8 @@
-#include "inexor/vulkan-renderer/render-graph/render_module.hpp"
+#include "vulkan-renderer/render-graph/render_module.hpp"
 
-#include "inexor/vulkan-renderer/render-graph/render_graph.hpp"
+#include "vulkan-renderer/render-graph/render_graph.hpp"
 
-#include "inexor/vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
 
 #include <utility>
 

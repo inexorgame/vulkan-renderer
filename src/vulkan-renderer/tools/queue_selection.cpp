@@ -1,6 +1,6 @@
-#include "inexor/vulkan-renderer/tools/queue_selection.hpp"
+#include "vulkan-renderer/tools/queue_selection.hpp"
 
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
 
 #include <algorithm>
 #include <set>

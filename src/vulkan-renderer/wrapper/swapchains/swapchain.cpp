@@ -1,13 +1,13 @@
-#include "inexor/vulkan-renderer/wrapper/swapchains/swapchain.hpp"
+#include "vulkan-renderer/wrapper/swapchains/swapchain.hpp"
 
-#include "inexor/vulkan-renderer/tools/enumerate.hpp"
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
-#include "inexor/vulkan-renderer/tools/representation.hpp"
-#include "inexor/vulkan-renderer/wrapper/commands/command_buffer.hpp"
-#include "inexor/vulkan-renderer/wrapper/commands/command_buffer_builder.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/device.hpp"
-#include "inexor/vulkan-renderer/wrapper/swapchains/swapchain_utils.hpp"
+#include "vulkan-renderer/tools/enumerate.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/tools/representation.hpp"
+#include "vulkan-renderer/wrapper/commands/command_buffer.hpp"
+#include "vulkan-renderer/wrapper/commands/command_buffer_builder.hpp"
+#include "vulkan-renderer/wrapper/core/device.hpp"
+#include "vulkan-renderer/wrapper/swapchains/swapchain_utils.hpp"
 
 #include <spdlog/spdlog.h>
 

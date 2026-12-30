@@ -1,8 +1,8 @@
-#include "inexor/vulkan-renderer/render-graph/staging_buffer.hpp"
+#include "vulkan-renderer/render-graph/staging_buffer.hpp"
 
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/device.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/wrapper/core/device.hpp"
 
 #include <algorithm>
 #include <cstddef>

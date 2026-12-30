@@ -1,7 +1,7 @@
 ﻿#include "renderer.hpp"
 
-#include "inexor/vulkan-renderer/wrapper/windows/surface.hpp"
-#include "inexor/vulkan-renderer/wrapper/windows/window.hpp"
+#include "vulkan-renderer/wrapper/windows/surface.hpp"
+#include "vulkan-renderer/wrapper/windows/window.hpp"
 
 #include <spdlog/spdlog.h>
 

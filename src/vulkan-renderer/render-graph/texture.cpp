@@ -1,13 +1,13 @@
-#include "inexor/vulkan-renderer/render-graph/texture.hpp"
+#include "vulkan-renderer/render-graph/texture.hpp"
 
-#include "inexor/vulkan-renderer/render-graph/staging_buffer.hpp"
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
-#include "inexor/vulkan-renderer/wrapper/commands/command_buffer.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/device.hpp"
-#include "inexor/vulkan-renderer/wrapper/images/image.hpp"
-#include "inexor/vulkan-renderer/wrapper/images/sampler.hpp"
-#include "inexor/vulkan-renderer/wrapper/synchronization/pipeline_barrier_batch_builder.hpp"
+#include "vulkan-renderer/render-graph/staging_buffer.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/wrapper/commands/command_buffer.hpp"
+#include "vulkan-renderer/wrapper/core/device.hpp"
+#include "vulkan-renderer/wrapper/images/image.hpp"
+#include "vulkan-renderer/wrapper/images/sampler.hpp"
+#include "vulkan-renderer/wrapper/synchronization/pipeline_barrier_batch_builder.hpp"
 
 #include <cstring>
 #include <utility>

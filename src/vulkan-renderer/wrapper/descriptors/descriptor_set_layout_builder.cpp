@@ -1,7 +1,7 @@
-#include "inexor/vulkan-renderer/wrapper/descriptors/descriptor_set_layout_builder.hpp"
+#include "vulkan-renderer/wrapper/descriptors/descriptor_set_layout_builder.hpp"
 
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/device.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/wrapper/core/device.hpp"
 
 namespace inexor::vulkan_renderer::wrapper::descriptors {
 

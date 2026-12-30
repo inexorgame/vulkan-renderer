@@ -1,7 +1,7 @@
 #include <gtest/gtest.h>
 
-#include <inexor/vulkan-renderer/octree/collision_query.hpp>
-#include <inexor/vulkan-renderer/octree/cube.hpp>
+#include <vulkan-renderer/octree/collision_query.hpp>
+#include <vulkan-renderer/octree/cube.hpp>
 
 namespace inexor::vulkan_renderer {
 

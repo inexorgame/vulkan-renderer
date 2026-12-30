@@ -2,8 +2,8 @@
 
 #include <volk.h>
 
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
-#include "inexor/vulkan-renderer/tools/queue_selection.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/tools/queue_selection.hpp"
 
 namespace inexor::vulkan_renderer::tools {
 

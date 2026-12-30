@@ -1,4 +1,4 @@
-#include "inexor/vulkan-renderer/wrapper/descriptors/descriptor_pool_allocator.hpp"
+#include "vulkan-renderer/wrapper/descriptors/descriptor_pool_allocator.hpp"
 
 #include <spdlog/spdlog.h>
 

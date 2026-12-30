@@ -1,10 +1,10 @@
-#include "inexor/vulkan-renderer/wrapper/commands/command_buffer.hpp"
+#include "vulkan-renderer/wrapper/commands/command_buffer.hpp"
 
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/tools/make_info.hpp"
-#include "inexor/vulkan-renderer/wrapper/core/device.hpp"
-#include "inexor/vulkan-renderer/wrapper/descriptors/per_frame_descriptor_sets.hpp"
-#include "inexor/vulkan-renderer/wrapper/pipelines/graphics_pipeline.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/make_info.hpp"
+#include "vulkan-renderer/wrapper/core/device.hpp"
+#include "vulkan-renderer/wrapper/descriptors/per_frame_descriptor_sets.hpp"
+#include "vulkan-renderer/wrapper/pipelines/graphics_pipeline.hpp"
 
 #include <spdlog/spdlog.h>
 

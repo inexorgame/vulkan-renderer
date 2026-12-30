@@ -1,15 +1,15 @@
-#include "inexor/vulkan-renderer/render-modules/octree/octree_renderer.hpp"
+#include "vulkan-renderer/render-modules/octree/octree_renderer.hpp"
 
-#include "inexor/vulkan-renderer/render-graph/buffer.hpp"
-#include "inexor/vulkan-renderer/render-graph/graphics_pass.hpp"
-#include "inexor/vulkan-renderer/render-graph/render_graph.hpp"
-#include "inexor/vulkan-renderer/render-graph/render_module.hpp"
-#include "inexor/vulkan-renderer/render-graph/texture.hpp"
-#include "inexor/vulkan-renderer/tools/camera.hpp"
-#include "inexor/vulkan-renderer/tools/exception.hpp"
-#include "inexor/vulkan-renderer/wrapper/descriptors/per_frame_descriptor_sets.hpp"
-#include "inexor/vulkan-renderer/wrapper/descriptors/write_descriptor_set_builder.hpp"
-#include "inexor/vulkan-renderer/wrapper/shaders/shader.hpp"
+#include "vulkan-renderer/render-graph/buffer.hpp"
+#include "vulkan-renderer/render-graph/graphics_pass.hpp"
+#include "vulkan-renderer/render-graph/render_graph.hpp"
+#include "vulkan-renderer/render-graph/render_module.hpp"
+#include "vulkan-renderer/render-graph/texture.hpp"
+#include "vulkan-renderer/tools/camera.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/wrapper/descriptors/per_frame_descriptor_sets.hpp"
+#include "vulkan-renderer/wrapper/descriptors/write_descriptor_set_builder.hpp"
+#include "vulkan-renderer/wrapper/shaders/shader.hpp"
 
 #include <fmt/color.h>
 #include <spdlog/fmt/bundled/color.h>

@@ -1,6 +1,6 @@
-#include "inexor/vulkan-renderer/wrapper/windows/surface.hpp"
+#include "vulkan-renderer/wrapper/windows/surface.hpp"
 
-#include "inexor/vulkan-renderer/tools/exception.hpp"
+#include "vulkan-renderer/tools/exception.hpp"
 
 #include <GLFW/glfw3.h>
 #include <spdlog/spdlog.h>
