@@ -55,7 +55,7 @@ add_subdirectory(src)
 
 if(MSVC)
     message(STATUS "Configuring Windows resource file")
-    add_subdirectory(platform/windows)
+    add_subdirectory(src/platform/windows)
 endif()
 
 if(INEXOR_BUILD_BENCHMARKS)

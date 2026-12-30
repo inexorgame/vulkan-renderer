@@ -35,4 +35,4 @@ BEGIN
     END
 END
 
-IDI_ICON1 ICON "${PROJECT_SOURCE_DIR}\\platform\\windows\\inexor_48x48px.ico"
+IDI_ICON1 ICON "${PROJECT_SOURCE_DIR}\\src\\platform\\windows\\inexor_48x48px.ico"
